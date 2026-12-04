@@ -24,6 +24,7 @@ The installer is per-user and needs no administrator rights. Once installed, the
 - Hydrostatic test planning against API 650 Table 7.1 filling rates
 - API Inspector AI using Claude Code or Codex already signed in on your computer
 - API 653 compliance check: weld spacing between new and existing welds, insert and patch limits, weld reinforcement and undercut, peaking, banding, misalignment, plumbness, roundness and remaining thickness, flagged on the 3D model with the clause (indicative, not a certified assessment)
+- UT readings import from CSV or Excel: readings are matched to their shell course and compass position or angle round the tank, reviewed before applying, and flagged against the minimum allowed thickness on the 3D model and in the report
 - `.dses3d` project files, undo and redo, autosave and automatic backups
 
 ## Release files
